@@ -1,0 +1,20 @@
+# Secretos: la clave de la API nunca se sube
+.env
+.env.*
+!.env.example
+
+# Entorno de Python (uv lo recrea con `uv sync`)
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+.ipython/
+
+# Sistema y editores
+.DS_Store
+.vscode/
+.idea/
+*.swp
